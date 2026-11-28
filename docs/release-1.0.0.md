@@ -34,7 +34,7 @@
 
 Требования: Windows 10 (1809+) или Windows 11, x64. Интернет нужен только для открытия ссылок и поиска.
 
-Подробное описание, скриншоты и исходники: [R9OFG/RcBase](https://github.com/R9OFG/RcBase).
+Подробное описание и скриншоты: [RcBase_Release](https://github.com/R9OFG/RcBase_Release).
 
 ---
 
