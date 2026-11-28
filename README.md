@@ -11,10 +11,7 @@
 
 ## Скачать
 
-[**RcBase 1.0.0 — ZIP**](https://github.com/R9OFG/RcBase_Release/releases/latest)
-· [прямая ссылка на архив](https://github.com/R9OFG/RcBase_Release/releases/download/v1.0.0/RcBase-1.0.0-win-x64.zip)
-
-Архив также лежит в репозитории:
+Архив лежит в репозитории:
 [releases/RcBase-1.0.0-win-x64.zip](releases/RcBase-1.0.0-win-x64.zip).
 
 Автономная сборка, .NET устанавливать не нужно.
